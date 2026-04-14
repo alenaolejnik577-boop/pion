@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сад Пионов | Домик Феи</title>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="главная1.css">
+</head>
+<body>
+
+    <!-- 1. Картинки-декор (теперь они в самом верху) -->
+    <img src="лево.jpg" class="corner-decor left-corner" alt="">
+    <img src="право.jpg" class="corner-decor right-corner" alt="">
+
+    <!-- 2. Шапка сайта -->
+    <header class="header">
+        <div class="special-logo">
+            Пионы <span class="letter-anchor">Ю<img src="лого2.0.jpg" class="logo-overlay"></span>лии
+        </div>
+        <nav class="nav">
+            <a href="главная1.1.html">О питомнике</a>
+            <a href="каталог.html">Каталог</a>
+            <a href="Контакты.html">Контакты</a>
+        </nav>
+    </header>
+
+    <!-- 3. Главный баннер -->
+    <section class="hero">
+        <img src="глав.баннер.png" alt="пионы" class="hero-image">
+        <div class="hero-content">
+            <a href="каталог.html" class="btn-fairy">Заглянуть в каталог</a>
+        </div>
+    </section>
+    <!-- Секция с описанием -->
+<section class="story-section">
+    <!-- Левая часть: картинка + текст -->
+    <div class="story-row">
+        <!-- Картинка-леана теперь слева от всего текста -->
+        <img src="2блоклеана.png" class="story-left-mini-img">
+        
+        <div class="story-content">
+            <h2>История нашего сада</h2>
+            <p> Все началось с одного единственного куста нежно-розового пиона, 
+            подаренного мамой много лет назад. Его аромат заполнял весь двор, 
+            и именно тогда родилась мечта — создать место, где весна длится вечно.</p>
+        <p>Сегодня «Пионы Юлии» — это не просто питомник, а маленькое сказочное 
+            королевство. Мы бережно выращиваем каждый сорт, чтобы он приносил 
+            в ваш дом частичку магии и вдохновения. Наши пионы зацветают 
+            самыми первыми, встречая солнце своими пышными бутонами.</p>
+            </div>
+        </div> <!-- Закрывает story-content -->
+
+    <!-- Большая картинка справа -->
+    <img src="2блокбукет.png" class="story-right-img" alt="Фото">
+</section> <!-- Закрывает story-section -->
+<footer class="elite-footer">
+    <div class="footer-inner">
+        <!-- Блок логотипа -->
+        <!-- Навигация: Тонкие линии и повтор кнопок -->
+        <nav class="footer-nav-links">
+            <a href="главная1.1.html" class="nav-item">О питомнике</a>
+            <a href="каталог.html" class="nav-item">Каталог сортов</a>
+            <a href="#gallery" class="nav-item">Галерея</a>
+            <a href="Контакты.html" class="nav-item">Контакты</a>
+        </nav>
+
+        <div class="footer-divider"></div>
+
+            <div class="social-col">
+                <a href="#" class="social-icon">WhatsApp</a>
+                <a href="#" class="social-icon">Telegram</a>
+                <a href="#" class="social-icon">VK</a>
+            </div>
+        </div>
+
+    </div>
+</footer>
+
+
+
+
+
+<script>
+    
+    document.addEventListener('DOMContentLoaded', () => {
+        document.querySelectorAll('.luxury-card').forEach(card => {
+            // Находим шапку карточки
+            const header = card.querySelector('.card-header');
+            
+            header.addEventListener('click', (e) => {
+                e.stopPropagation(); // Чтобы клик не улетал дальше
+                card.classList.toggle('active');
+            });
+        });
+    });
+</script>
